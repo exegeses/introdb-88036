@@ -1,9 +1,9 @@
 # Tipos de datos en MySQL
 
-> Podemos agrupar los tipos de datos en tres grandes grupos
+Podemos agrupar los tipos de datos en tres grandes grupos
 
 ## Numéricos
-> Enteros
+Enteros
 
     tinyint   -128 a 127 | 255 (unsigned)  
     smallint  -32768 a 32767 | 65535 (unsigned)  
@@ -12,13 +12,13 @@
     bigint 18446744073709551615 (unsigned)   
 
 
-> Decimales
+Decimales
 
     float
     double
     decimal
 
-> Otros
+Otros
 
     boolean     1 | 0
     bit         10

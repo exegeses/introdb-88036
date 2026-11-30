@@ -32,12 +32,24 @@ Ejemplo práctico:
 ```sql
 CREATE TABLE clientes
 (
-    idCliente int,
-    nombre varchar(50),
-    apellido varchar(50),
-    dni int,
-    telefono varchar(30),
+    idCliente smallint unsigned auto_increment primary key,
+    nombre varchar(50) not null,
+    apellido varchar(50) not null,
+    dni int unsigned unique not null,
+    telefono varchar(30) not null,
     email varchar(60),
-    fechaAlta date
+    fechaAlta date not null
 );
+```
+
+## Eliminar una tabla
+Para eliminar una tabla utilizamos el comando **DROP TABLE**
+
+```sql
+DROP TABLE nombreTabla;
+```
+
+### Ver la estructrura de una tabla
+```sql
+describe nombreTabla;
 ```
