@@ -1,0 +1,51 @@
+id_producto,producto,precio,marca,categoria
+37,"Anker PowerCore 26800mAh",100.00,Anker,"Cargadores y Cables"
+38,"Anker Cable USB-C a Lightning MFi 1m",20.00,Anker,"Cargadores y Cables"
+39,"Anker 737 Cargador 120W GaN",86.50,Anker,"Cargadores y Cables"
+1,"iPhone 15 128GB Negro",1133.50,Apple,Smartphones
+2,"iPhone 15 Pro 256GB Titanio",1533.50,Apple,Smartphones
+3,"MacBook Air M2 8GB 256GB",1666.50,Apple,Notebooks
+4,"MacBook Pro M3 16GB 512GB",2600.00,Apple,Notebooks
+5,"iPad Air 11" M2 64GB WiFi",866.50,Apple,Tablets
+6,"Apple Watch Series 9 45mm",600.00,Apple,Smartwatches
+7,"AirPods Pro 2da Generación",433.50,Apple,Auriculares
+49,"Apple Magic Keyboard Touch ID ES",200.00,Apple,"Accesorios Apple"
+50,"Apple MagSafe Charger 2m",53.50,Apple,"Accesorios Apple"
+32,"Asus ROG Zephyrus G14 RTX 4060",1933.50,Asus,Notebooks
+33,"Asus ProArt PA279CRV 27" 4K",600.00,Asus,Monitores
+20,"Bose QuietComfort 45",433.50,Bose,Auriculares
+21,"Bose SoundLink Flex",233.50,Bose,Parlantes
+28,"Dell XPS 15 i7 32GB 1TB",2200.00,Dell,Notebooks
+29,"Dell Monitor S2722QC 27" 4K",366.50,Dell,Monitores
+47,"Epson EcoTank L3250",233.50,Epson,Impresoras
+48,"Epson EF-21 Mini Proyector",466.50,Epson,Proyectores
+44,"Harman Kardon Onyx Studio 8",366.50,"Harman Kardon",Parlantes
+26,"HP Victus 15 Ryzen 5 16GB 512GB",800.00,HP,Notebooks
+27,"HP LaserJet Pro M404dn",400.00,HP,Impresoras
+17,"JBL Charge 5",200.00,JBL,Parlantes
+18,"JBL Flip 6",126.50,JBL,Parlantes
+19,"JBL Tune 770NC",166.50,JBL,Auriculares
+30,"Lenovo IdeaPad 5 i5 8GB 512GB",600.00,Lenovo,Notebooks
+31,"Lenovo Tab P12 256GB",500.00,Lenovo,Tablets
+14,"LG OLED 55" C3 4K",1466.50,LG,Televisores
+15,"LG Monitor 27" UltraFine 4K",500.00,LG,Monitores
+34,"Logitech MX Master 3S",133.50,Logitech,"Teclados y Mouse"
+35,"Logitech MX Keys S",166.50,Logitech,"Teclados y Mouse"
+36,"Logitech G Pro X Superlight 2",200.00,Logitech,"Teclados y Mouse"
+45,"Marshall Emberton III",200.00,Marshall,Parlantes
+46,"Marshall Acton III",533.50,Marshall,Parlantes
+24,"Motorola Edge 40 256GB",466.50,Motorola,Smartphones
+25,"Motorola Moto G84 256GB",253.50,Motorola,Smartphones
+16,"Philips Hue Starter Kit",200.00,Philips,"Cargadores y Cables"
+42,"Pioneer DJ DDJ-400",466.50,Pioneer,"Reproductores de Audio"
+43,"Pioneer Stereo A-10",400.00,Pioneer,"Home Theater"
+8,"Samsung Galaxy S24 256GB",1000.00,Samsung,Smartphones
+9,"Samsung Galaxy Tab S9 128GB",666.50,Samsung,Tablets
+10,"Samsung Smart TV 55" QLED 4K",800.00,Samsung,Televisores
+40,"Sennheiser HD 560S",300.00,Sennheiser,Auriculares
+41,"Sennheiser Momentum 4 Wireless",466.50,Sennheiser,Auriculares
+11,"Sony WH-1000XM5",466.50,Sony,Auriculares
+12,"Sony WF-1000XM5",333.50,Sony,Auriculares
+13,"Sony Bravia XR 65" OLED 4K",1866.50,Sony,Televisores
+22,"Xiaomi Redmi Note 13 128GB",286.50,Xiaomi,Smartphones
+23,"Xiaomi Mi Band 8",60.00,Xiaomi,Wearables
